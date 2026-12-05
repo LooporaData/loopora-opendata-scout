@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "opendata-scout": {
+      "type": "http",
+      "url": "${user_config.mcp_url}",
+      "timeout": 120000,
+      "oauth": {
+        "clientId": "1dnoek2vcvrullh47elans075o",
+        "callbackPort": 9876,
+        "scopes": "openid email profile"
+      }
+    }
+  }
+}

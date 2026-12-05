@@ -1,0 +1,21 @@
+{
+  "name": "opendata-scout",
+  "displayName": "Open Dataset Scout",
+  "version": "0.1.0",
+  "description": "Find and rank public healthcare datasets and follow the research news that moves them.",
+  "author": {
+    "name": "LooporaData",
+    "url": "https://github.com/LooporaData"
+  },
+  "license": "UNLICENSED",
+  "homepage": "https://github.com/LooporaData/loopora-opendata-scout",
+  "repository": "https://github.com/LooporaData/loopora-opendata-scout",
+  "userConfig": {
+    "mcp_url": {
+      "type": "string",
+      "title": "MCP server URL",
+      "description": "Open Dataset Scout MCP server URL.",
+      "default": "https://opendata.core.looporadata.ai/mcp"
+    }
+  }
+}

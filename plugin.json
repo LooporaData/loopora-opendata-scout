@@ -1,0 +1,11 @@
+{
+  "name": "opendata-scout",
+  "description": "Find and rank public healthcare datasets and follow the research news that moves them.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Loopora Data"
+  },
+  "license": "UNLICENSED",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

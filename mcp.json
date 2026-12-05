@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "opendata-scout": {
+      "type": "http",
+      "url": "https://opendata.core.looporadata.ai/mcp",
+      "timeout": 120000
+    }
+  }
+}

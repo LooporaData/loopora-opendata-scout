@@ -1,0 +1,15 @@
+{
+  "name": "loopora-opendata-scout",
+  "description": "Open Dataset Scout for Claude Code.",
+  "owner": {
+    "name": "LooporaData",
+    "url": "https://github.com/LooporaData"
+  },
+  "plugins": [
+    {
+      "name": "opendata-scout",
+      "source": "./",
+      "description": "Find and rank public healthcare datasets and follow the research news that moves them."
+    }
+  ]
+}
