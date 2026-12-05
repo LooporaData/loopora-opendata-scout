@@ -12,6 +12,7 @@ Each candidate has two scores that stay separate. `useful_score` (0 to 100) come
 Only candidates in a buyer lane (`metabolomics` or `radiogenomics`) have status `ranked`. Synthetic EHR is `sandbox`, and everything else is `watch`.
 
 - List and filter with `search_candidates`. It takes `q` (name, description, source id), `source`, `status`, `lane`, `license_class`, `commercial`, `min_score`, `portal`, `sort`, `direction`, `limit` and `offset`. "Commercially usable ranked datasets" is `status="ranked", commercial="yes"`.
+- `portal` filters by state on the Loopora portal: `registered` (on the portal, not published), the portal's own statuses `draft`, `in_review`, `verified`, `published` and `unpublished`, or `neither`. Stored statuses refresh after the daily crawl. Call `refresh_portal_status` first when the user needs them current.
 - Open one with `get_candidate`. It returns every stored field, the latest ingest events, and links to the Scout page and the portal dataset.
 - Each result has a `web_url`. Give it to the user when they want to see the page.
 

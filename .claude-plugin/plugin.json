@@ -1,7 +1,7 @@
 {
   "name": "opendata-scout",
   "displayName": "Open Dataset Scout",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Find and rank public healthcare datasets and follow the research news that moves them.",
   "author": {
     "name": "LooporaData",
